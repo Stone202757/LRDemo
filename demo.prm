@@ -1,0 +1,8 @@
+[parameter:testParam]
+CurrentValue="123"
+IsEncrypt="NO"
+IsServer="NO"
+OriginalValue=""
+ParamName="testParam"
+Prompt="only for testing"
+Type="Custom"
