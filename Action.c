@@ -1,6 +1,6 @@
 Action()
 {
-
+//	this only for testing
 	web_set_sockets_option("SSL_VERSION", "AUTO");
 
 	/*Possible OAUTH authorization was detected. It is recommended to correlate the authorization parameters.*/
